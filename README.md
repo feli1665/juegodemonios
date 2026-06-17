@@ -1,2 +1,1 @@
-# juegodemonios
-juego de consola. "Los 5 demonios"
+# Juego Demonios - Los 5 demonios
