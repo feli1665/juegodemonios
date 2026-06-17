@@ -1,0 +1,36 @@
+# depslib dependency file v1.0
+1781711302 source:c:\users\usuario\onedrive\escritorio\tpidado\tpi\tpi\tpi\tpidemon\tpidemon\jugar.cpp
+	<iostream>
+	"jugar.h"
+
+1781303218 c:\users\usuario\onedrive\escritorio\tpidado\tpi\tpi\tpi\tpidemon\tpidemon\jugar.h
+	<string>
+
+1781202834 source:c:\users\usuario\onedrive\escritorio\tpidado\tpi\tpi\tpi\tpidemon\tpidemon\main.cpp
+	<iostream>
+	<ctime>
+	"menu.h"
+
+1781202422 c:\users\usuario\onedrive\escritorio\tpidado\tpi\tpi\tpi\tpidemon\tpidemon\menu.h
+
+1781712906 source:c:\users\usuario\onedrive\escritorio\tpidado\tpi\tpi\tpi\tpidemon\tpidemon\menu.cpp
+	<iostream>
+	<string>
+	<cstdlib>
+	"jugar.h"
+	"estadisticas.h"
+	"creditos.h"
+
+1781711759 source:c:\users\usuario\onedrive\escritorio\tpidado\tpi\tpi\tpi\tpidemon\tpidemon\estadisticas.cpp
+	<iostream>
+	"estadisticas.h"
+
+1781710509 c:\users\usuario\onedrive\escritorio\tpidado\tpi\tpi\tpi\tpidemon\tpidemon\estadisticas.h
+	<iostream>
+
+1781712852 source:c:\users\usuario\onedrive\escritorio\tpidado\tpi\tpi\tpi\tpidemon\tpidemon\creditos.cpp
+	<iostream>
+	"creditos.h"
+
+1781712852 c:\users\usuario\onedrive\escritorio\tpidado\tpi\tpi\tpi\tpidemon\tpidemon\creditos.h
+
